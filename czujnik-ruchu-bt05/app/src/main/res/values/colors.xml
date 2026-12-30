@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="bg_screen">#F3F5F9</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="alert_ok_bg">#E8F5E9</color>
+    <color name="alert_ok_text">#1B5E20</color>
+    <color name="alert_red_bg">#D32F2F</color>
+    <color name="alert_red_text">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+</resources>
